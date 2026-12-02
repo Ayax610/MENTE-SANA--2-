@@ -2,6 +2,7 @@
 # MENTE SANA 
 
 Aquí explicaré que es lo que realiza la página de mi equipo.
+<img width="1892" height="896" alt="image" src="https://github.com/user-attachments/assets/4dca2da3-351b-46eb-9715-a2bf2531212d" />
 
 
 
