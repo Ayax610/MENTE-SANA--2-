@@ -1,60 +1,94 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+    <!-- =====================================
+         CONFIGURACIÓN GENERAL DEL DOCUMENTO
+    ====================================== -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Salud Mental Ayax</title>
+
+    <!-- Hoja de estilos CSS -->
     <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
+    <!-- =====================================
+         ENCABEZADO Y NAVEGACIÓN
+    ====================================== -->
+
     <header>
+
         <nav class="navbar">
 
-            <!-- Logo a la izquierda -->
+            <!-- Logo -->
             <a href="index.html" class="logo">
                 <img src="logo2.png" alt="Logo de la empresa">
             </a>
-           
+
+            <!-- Nombre de la empresa -->
             <div class="nombre_empresa">
+
                 <p>
                     <span class="nombre-principal">Mente Sana</span>
-                    <span class="nombre-marca">AYAX </span>
+                    <span class="nombre-marca">AYAX</span>
                     <span class="nombre-subtitulo">Salud Mental</span>
                 </p>
+
             </div>
 
-            <!-- Enlaces a la derecha -->
+            <!-- Menú de navegación -->
             <ul class="menu">
+
                 <li><a href="index.html">Inicio</a></li>
+
                 <li><a href="Temas.html">Temas</a></li>
-                <li><a href="test.html" class="activo">Test<br> Emocional</a></li>
+
+                <li>
+                    <a href="test.html" class="activo">
+                        Test<br> Emocional
+                    </a>
+                </li>
+
                 <li><a href="Salud_Fisica.html">Salud Física</a></li>
+
                 <li><a href="Consejos.html">Consejos</a></li>
+
                 <li><a href="Ayuda.php">Ayuda</a></li>
+
                 <li><a href="sobre.html">¿Quiénes Somos?</a></li>
 
             </ul>
 
         </nav>
+
     </header>
 
 
-    <!-- CONTENIDO PRINCIPAL -->
-    <main class="test-emocional">
+    <!-- =====================================
+         CONTENIDO PRINCIPAL DEL TEST
+    ====================================== -->
 
-        <!-- INTRODUCCIÓN -->
-        <section class="test-intro">
+    <main class="testEmocional">
+
+        <!-- =================================
+             INTRODUCCIÓN
+        ================================== -->
+
+        <section class="testIntro">
 
             <h1>Test de bienestar emocional</h1>
 
-            <h3 >Conoce cómo te has sentido últimamente</h3>
+            <h3>Conoce cómo te has sentido últimamente</h3>
 
             <p>
                 Descubre cómo ha sido tu bienestar durante las últimas
-                dos semanas.<br> Responde con sinceridad, pensando en cómo
+                dos semanas.<br>
+                Responde con sinceridad, pensando en cómo
                 te has sentido.<br><br>
             </p>
 
@@ -67,7 +101,10 @@
         </section>
 
 
-        <!-- FORMULARIO -->
+        <!-- =================================
+             FORMULARIO DE PREGUNTAS
+        ================================== -->
+
         <form id="formTest">
 
             <p class="instrucciones">
@@ -76,9 +113,10 @@
 
 
             <!-- PREGUNTA 1 -->
+
             <fieldset class="pregunta">
 
-                <div class="titulo-pregunta">
+                <div class="tituloPregunta">
                     Me he sentido alegre y de buen humor.
                 </div>
 
@@ -116,9 +154,10 @@
 
 
             <!-- PREGUNTA 2 -->
+
             <fieldset class="pregunta">
 
-                <div class="titulo-pregunta">
+                <div class="tituloPregunta">
                     Me he sentido tranquilo y relajado.
                 </div>
 
@@ -156,9 +195,10 @@
 
 
             <!-- PREGUNTA 3 -->
+
             <fieldset class="pregunta">
 
-                <div class="titulo-pregunta">
+                <div class="tituloPregunta">
                     Me he sentido activo y con energía.
                 </div>
 
@@ -196,9 +236,10 @@
 
 
             <!-- PREGUNTA 4 -->
+
             <fieldset class="pregunta">
 
-                <div class="titulo-pregunta">
+                <div class="tituloPregunta">
                     Me he despertado sintiéndome descansado.
                 </div>
 
@@ -236,9 +277,10 @@
 
 
             <!-- PREGUNTA 5 -->
+
             <fieldset class="pregunta">
 
-                <div class="titulo-pregunta">
+                <div class="tituloPregunta">
                     Mi vida cotidiana ha estado llena de cosas que me interesan.
                 </div>
 
@@ -275,21 +317,22 @@
             </fieldset>
 
 
-            <!-- BOTÓN -->
-            <button type="submit" class="btn-test">
+            <!-- =================================
+                 BOTÓN PARA ENVIAR EL TEST
+            ================================== -->
+
+            <button type="submit" class="btnTest">
                 Ver mi resultado
             </button>
 
         </form>
 
 
-        <!-- RESULTADO -->
-        <section
-            id="resultadoTest"
-            class="resultado"
-            aria-live="polite"
-            hidden
-        >
+        <!-- =================================
+             RESULTADOS DEL TEST
+        ================================== -->
+
+        <section id="resultadoTest" class="resultado" aria-live="polite" hidden>
 
             <h2>Tu resultado</h2>
 
@@ -303,64 +346,68 @@
 
             <p id="recomendacion"></p>
 
-            <button
-                type="button"
-                id="reiniciarTest"
-                class="btn-test"
-            >
+            <button type="button" id="reiniciarTest" class="btnTest">
                 Volver a realizar el test
             </button>
 
         </section>
 
-<div class="fuente-test">
 
-    <p>
-        Cuestionario WHO-5 de bienestar de la Organización
-        Mundial de la Salud.
-    </p>
+        <!-- =================================
+             FUENTE Y REFERENCIAS
+        ================================== -->
 
-    <p class="nota-test">
-        Utilizado con fines educativos e informativos.
-    </p>
+        <div class="fuenteTest">
 
-    <a
-        class="enlace-fuente"
-        href="https://www.who.int/es/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
-        target="_blank"
-        rel="noopener"
-    >
-        Consultar la publicación oficial
-    </a>
+            <p>
+                Cuestionario WHO-5 de bienestar de la Organización
+                Mundial de la Salud.
+            </p>
 
-</div>
-        <!-- FUENTE -->
- 
+            <p class="notaTest">
+                Utilizado con fines educativos e informativos.
+            </p>
+
+            <a class="enlaceFuente" href="https://www.who.int/es/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+                target="_blank" rel="noopener">
+                Consultar la publicación oficial
+            </a>
+
+        </div>
 
     </main>
 
 
-    <!-- JAVASCRIPT DEL TEST -->
+    <!-- =====================================
+         CONEXIÓN CON JAVASCRIPT
+    ====================================== -->
+
     <script src="test.js"></script>
+
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <footer>
+
+        <div class="footer-marca">
+            Mente Sana <span>AYAX · LOMS</span>
+        </div>
+
+        <p class="footer-frase">
+            Cuidar tu mente es parte de tu bienestar.
+        </p>
+
+        <div class="footer-linea"></div>
+
+        <p class="footer-copy">
+            © 2026 Mente Sana AYAX · LOMS
+            · Todos los derechos reservados.
+        </p>
+
+    </footer>
 
 </body>
 
-
-
-<footer>
-    <div class="footer-marca">
-        Mente Sana <span>AYAX · LOMS</span>
-    </div>
-
-    <p class="footer-frase">
-        Cuidar tu mente es parte de tu bienestar.
-    </p>
-
-    <div class="footer-linea"></div>
-
-    <p class="footer-copy">
-        © 2026 Mente Sana AYAX · LOMS
-        · Todos los derechos reservados.
-    </p>
-</footer>
 </html>
