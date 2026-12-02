@@ -8,7 +8,7 @@ Aquí explicaré que es lo que realiza la página de mi equipo.
 </p>
 
 
-#Index.html
+## Index.html
 Creamos el index principal que es **Inicio ** 
 
 
