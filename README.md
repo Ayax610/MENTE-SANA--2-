@@ -1,7 +1,10 @@
 
 # MENTE SANA 
-
+[Mente Sana Ayax](http://cp1.awardspace.net/file-manager/www/mentesanaayax.atwebpages.com "Mente Sana Ayax")
 Aquí explicaré que es lo que realiza la página de mi equipo.
+
+
+<img width="1892" height="896" alt="image" src="https://github.com/user-attachments/assets/31d8c507-c1a5-4678-867e-f2f84a2fe8ce" />
 
 
 
@@ -9,7 +12,8 @@ Aquí explicaré que es lo que realiza la página de mi equipo.
 
 
 ## Index.html
-Creamos el index principal que es **Inicio ** 
+Creamos el index principal que es **Inicio**. 
+
 
 
 
@@ -126,28 +130,40 @@ Creamos el index principal que es **Inicio **
 
 ## Temas
 Seguimos con la sección de **Temas** que contiene los problemas de la **Salud Mental**.
+<img width="1892" height="906" alt="image" src="https://github.com/user-attachments/assets/008149bf-983a-4c0a-93d0-1409d0046b27" />
+
 
 
 ## Test
 
 Aquí realizamos un **Test** verificado por la **OMS** para realizarlo y examinar aprox. tu estado mental.
 
-## Salud_Fisica
+<img width="1880" height="907" alt="image" src="https://github.com/user-attachments/assets/b387ecee-3279-4203-9ce6-0fe351e286ac" />
+
+
+## Salud Física
 
 En esta parte va a venir informacion y como calcular el **IMC(Indice de Masa Corporal) y los rangos del IMC**
 
 **Crear un espacio para el bienestar emocional   ** 
+<img width="1884" height="888" alt="image" src="https://github.com/user-attachments/assets/e48d6f76-7023-4ed4-b636-2dc5ddaf4691" />
+
 
 ## Consejos
 
 Acá pusimos **consejos** para sentirte mejor y pequeños habitos para realizar.
+<img width="1464" height="906" alt="image" src="https://github.com/user-attachments/assets/fe06954d-79e3-4043-9281-8c45c1878392" />
+
 
 ## Ayuda
 Creamos una seccion de **Ayuda** donde te registras.
+<img width="1859" height="860" alt="image" src="https://github.com/user-attachments/assets/6874f16b-2d61-425d-ba04-691e076a9b46" />
 
 ## Somos 
 
 Acá un apartado de **Quiénes somos**.
+<img width="1851" height="928" alt="image" src="https://github.com/user-attachments/assets/c321749f-8d52-4e09-9400-d69d3c301ddf" />
+
 
 ## Calculadora.js 
 
