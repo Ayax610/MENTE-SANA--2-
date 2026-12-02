@@ -1,6 +1,8 @@
 
 # MENTE SANA 
-[Mente Sana Ayax](http://cp1.awardspace.net/file-manager/www/mentesanaayax.atwebpages.com "Mente Sana Ayax")
+[Mente Sana Ayax]([http://cp1.awardspace.net/file-manager/www/mentesanaayax.atwebpages.com "Mente Sana Ayax](http://mentesanaayax.atwebpages.com/sobre.html)")
+
+
 Aquí explicaré que es lo que realiza la página de mi equipo.
 
 
