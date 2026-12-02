@@ -1,148 +1,337 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
+    <!-- ==========================================
+         CONFIGURACIÓN GENERAL DEL DOCUMENTO
+    =========================================== -->
+
+    <!-- Codificación de caracteres -->
     <meta charset="UTF-8">
+
+    <!-- Adaptación de la página a dispositivos móviles -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece en la pestaña del navegador -->
     <title>Salud Mental Ayax</title>
+
+    <!-- Enlace a la hoja de estilos CSS -->
     <link rel="stylesheet" href="estilos.css">
+
 </head>
 
 <body>
 
+    <!-- ==========================================
+         ENCABEZADO Y BARRA DE NAVEGACIÓN
+    =========================================== -->
+
     <header>
+
+        <!-- Menú principal de navegación -->
         <nav class="navbar">
 
-            <!-- Logo a la izquierda -->
+            <!-- Logotipo de la empresa -->
             <a href="index.html" class="logo">
+
                 <img src="logo2.png" alt="Logo de la empresa">
+
             </a>
-           
-            <div class="nombre_empresa">
+
+            <!-- Nombre e identidad de la empresa -->
+            <div class="nombreEmpresa">
+
                 <p>
-                    <span class="nombre-principal">Mente Sana</span>
-                    <span class="nombre-marca">AYAX </span>
-                    <span class="nombre-subtitulo">Salud Mental</span>
+                    <span class="nombrePrincipal">
+                        Mente Sana
+                    </span>
+
+                    <span class="nombreMarca">
+                        AYAX
+                    </span>
+
+                    <span class="nombreSubtitulo">
+                        Salud Mental
+                    </span>
                 </p>
+
             </div>
 
-            <!-- Enlaces a la derecha -->
+            <!-- Enlaces de navegación hacia las demás páginas -->
             <ul class="menu">
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="Temas.html" class="activo">Temas</a></li>
-                <li><a href="test.html">Test<br> Emocional</a></li>
-                <li><a href="Salud_Fisica.html">Salud Física</a></li>
-                <li><a href="Consejos.html" >Consejos</a></li>
-                <li><a href="Ayuda.php">Ayuda</a></li>
-                <li><a href="sobre.html">¿Quiénes Somos?</a></li>
+
+                <li>
+                    <a href="index.html">
+                        Inicio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Temas.html" class="activo">
+                        Temas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="test.html">
+                        Test<br>Emocional
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Salud_Fisica.html">
+                        Salud Física
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Consejos.html">
+                        Consejos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Ayuda.php">
+                        Ayuda
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html">
+                        ¿Quiénes Somos?
+                    </a>
+                </li>
 
             </ul>
 
         </nav>
+
     </header>
-    
 
-   
-<main>
-  
 
-    <section class="contenido">
-        <div class="texto">
-              <h1>Temas de salud mental</h1>
-    <h3>
-        Conoce más sobre los temas que pueden afectar
-        tu bienestar emocional<br> y aprende cómo manejarlos.
-    </h3><br><br>
-          
-<div class="contenedor-temas">
+    <!-- ==========================================
+         CONTENIDO PRINCIPAL DE LA PÁGINA
+    =========================================== -->
 
-    <section class="tarjeta-temas">
-        <img src="estres_Escolar.png" class="card_imagen" alt="Estrés escolar">
+    <main>
 
-        <div class="card-body">
-            <h4 class="card-title">Estrés Escolar</h4>
-            <p class="card-text">
-                El estrés escolar es una condición común que afecta a muchos estudiantes. Aprende cómo manejarlo de manera efectiva.
-            </p>
-            <a href="https://www.psicologiamadrid.es/estres-escola-causas-consecuencias-soluciones-estudiantes-familias/" class="btn_card">Leer más</a><br><br>
+        <!-- Sección que presenta los temas de salud mental -->
+        <section class="contenido">
+
+            <!-- Contenedor general del texto y las tarjetas -->
+            <div class="texto">
+
+                <!-- Título principal de la sección -->
+                <h1>Temas de salud mental</h1>
+
+                <!-- Descripción introductoria de los temas -->
+                <h3>
+                    Conoce más sobre los temas que pueden afectar
+                    tu bienestar emocional<br>
+                    y aprende cómo manejarlos.
+                </h3>
+
+                <br><br>
+
+                <!-- ==================================
+                     CONTENEDOR DE TARJETAS DE TEMAS
+                =================================== -->
+
+                <div class="contenedorTemas">
+
+
+                    <!-- ==================================
+                         TARJETA 1: ESTRÉS ESCOLAR
+                    =================================== -->
+
+                    <section class="tarjetaTemas">
+
+                        <!-- Imagen representativa del estrés escolar -->
+                        <img src="estres_Escolar.png" class="cardImagen" alt="Estrés escolar">
+
+                        <!-- Contenido informativo de la tarjeta -->
+                        <div class="cardBody">
+
+                            <!-- Nombre del tema -->
+                            <h4 class="cardTitle">
+                                Estrés Escolar
+                            </h4>
+
+                            <!-- Descripción del tema -->
+                            <p class="cardText">
+                                El estrés escolar es una condición común
+                                que afecta a muchos estudiantes. Aprende
+                                cómo manejarlo de manera efectiva.
+                            </p>
+
+                            <!-- Enlace externo para obtener más información -->
+                            <a href="https://www.psicologiamadrid.es/estres-escola-causas-consecuencias-soluciones-estudiantes-familias/"
+                                class="btnCard">
+                                Leer más
+                            </a>
+
+                            <br><br>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ==================================
+                         TARJETA 2: ANSIEDAD
+                    =================================== -->
+
+                    <section class="tarjetaTemas">
+
+                        <!-- Imagen representativa de la ansiedad -->
+                        <img src="ansiedad.png" class="cardImagen" alt="Ansiedad">
+
+                        <!-- Contenido informativo de la tarjeta -->
+                        <div class="cardBody">
+
+                            <!-- Nombre del tema -->
+                            <h4 class="cardTitle">
+                                Ansiedad
+                            </h4>
+
+                            <!-- Descripción del tema -->
+                            <p class="cardText">
+                                La ansiedad es un trastorno mental común
+                                que puede afectar a personas de todas las
+                                edades. Aprende cómo manejarla de manera
+                                efectiva.
+                            </p>
+
+                            <!-- Enlace externo para obtener más información -->
+                            <a href="https://childmind.org/es/articulo/de-que-manera-la-ansiedad-afecta-a-los-adolescentes/"
+                                class="btnCard">
+                                Leer más
+                            </a>
+
+                            <br><br>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ==================================
+                         TARJETA 3: AUTOESTIMA
+                    =================================== -->
+
+                    <section class="tarjetaTemas">
+
+                        <!-- Imagen representativa de la autoestima -->
+                        <img src="autoestima.png" class="cardImagen" alt="Autoestima">
+
+                        <!-- Contenido informativo de la tarjeta -->
+                        <div class="cardBody">
+
+                            <!-- Nombre del tema -->
+                            <h4 class="cardTitle">
+                                Autoestima
+                            </h4>
+
+                            <!-- Descripción del tema -->
+                            <p class="cardText">
+                                La autoestima es una parte importante
+                                de la salud mental. Aprende cómo mejorar
+                                tu autoestima y sentirte mejor contigo
+                                mismo.
+                            </p>
+
+                            <!-- Enlace externo para obtener más información -->
+                            <a href="https://www.salutmentalcv.org/importancia-autoestima-adolescencia-analisis-estrategias-intervencion/"
+                                class="btnCard">
+                                Leer más
+                            </a>
+
+                            <br><br>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ==================================
+                         TARJETA 4: MANEJO DE EMOCIONES
+                    =================================== -->
+
+                    <section class="tarjetaTemas">
+
+                        <!-- Imagen representativa del manejo de emociones -->
+                        <img src="manejo_de_emociones.png" class="cardImagen" alt="Manejo de emociones">
+
+                        <!-- Contenido informativo de la tarjeta -->
+                        <div class="cardBody">
+
+                            <!-- Nombre del tema -->
+                            <h4 class="cardTitle">
+                                Manejo de emociones
+                            </h4>
+
+                            <!-- Descripción del tema -->
+                            <p class="cardText">
+                                Aprende técnicas efectivas para manejar
+                                tus emociones y mantener un equilibrio
+                                emocional saludable.
+                            </p>
+
+                            <br>
+
+                            <!-- Enlace externo para obtener más información -->
+                            <a href="https://linaresnevadopsicologos.com/como-manejar-emociones-fuertes-en-adolescentes/"
+                                class="btnCard">
+                                Leer más
+                            </a>
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+
+                <!-- Fin del contenedor de tarjetas -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         PIE DE PÁGINA
+    =========================================== -->
+
+    <footer>
+
+        <!-- Nombre y marca del proyecto -->
+        <div class="footerMarca">
+
+            Mente Sana
+            <span>AYAX · LOMS</span>
+
         </div>
-    </section>
 
-    <section class="tarjeta-temas">
-        <img src="ansiedad.png" class="card_imagen" alt="Ansiedad">
+        <!-- Frase representativa de la página -->
+        <p class="footerFrase">
+            Cuidar tu mente es parte de tu bienestar.
+        </p>
 
-        <div class="card-body">
-            <h4 class="card-title">Ansiedad</h4>
-            <p class="card-text">
-                La ansiedad es un trastorno mental común que puede afectar a personas de todas las edades. Aprende cómo manejarla de manera efectiva.
-            </p>
-            <a href="https://childmind.org/es/articulo/de-que-manera-la-ansiedad-afecta-a-los-adolescentes/" class="btn_card">Leer más</a><br><br>
-        </div>
-    </section>
+        <!-- Línea divisoria del pie de página -->
+        <div class="footerLinea"></div>
 
-    <section class="tarjeta-temas">
-        <img src="autoestima.png" class="card_imagen" alt="Autoestima">
+        <!-- Información de derechos de autor -->
+        <p class="footerCopy">
+            © 2026 Mente Sana AYAX · LOMS
+            · Todos los derechos reservados.
+        </p>
 
-        <div class="card-body">
-            <h4 class="card-title">Autoestima</h4>
-            <p class="card-text">
-                La autoestima es una parte importante de la salud mental. Aprende cómo mejorar tu autoestima y sentirte mejor contigo mismo.
-            </p>
-            <a href="https://www.salutmentalcv.org/importancia-autoestima-adolescencia-analisis-estrategias-intervencion/" class="btn_card">Leer más</a><br><br>
-        </div>
-    </section>
-
-        <section class="tarjeta-temas">
-        <img src="manejo_de_emociones.png" class="card_imagen" alt="Manejo de emociones">
-
-        <div class="card-body">
-            <h4 class="card-title">Manejo de emociones</h4>
-            <p class="card-text">
-                Aprende técnicas efectivas para manejar tus emociones y mantener un equilibrio emocional saludable.
-            </p><br>
-            <a href="https://linaresnevadopsicologos.com/como-manejar-emociones-fuertes-en-adolescentes/" class="btn_card">Leer más</a>
-        </div>
-    </section>
-
-
-</div>
-
-</div>
-
-
-
-       
-    
-    </section>
-
-   
-    
-</main>
-
-
-    
-        
-  
-
+    </footer>
 
 </body>
 
-
-
-<footer>
-    <div class="footer-marca">
-        Mente Sana <span>AYAX · LOMS</span>
-    </div>
-
-    <p class="footer-frase">
-        Cuidar tu mente es parte de tu bienestar.
-    </p>
-
-    <div class="footer-linea"></div>
-
-    <p class="footer-copy">
-        © 2026 Mente Sana AYAX · LOMS
-        · Todos los derechos reservados.
-    </p>
-</footer>
 </html>
